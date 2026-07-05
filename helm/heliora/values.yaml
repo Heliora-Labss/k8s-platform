@@ -1,0 +1,12 @@
+# Global values shared by all sub-charts.
+global:
+  org: Heliora Labss
+  kafkaBrokers: kafka.heliora.internal:9092
+  postgresHost: postgres.heliora.internal
+  postgresDatabase: heliora_fleet
+  s3Bucket: telemetry-lake
+  auth:
+    realm: heliora-prod
+    url: https://auth.heliora.internal
+  controlApi:
+    url: https://api.heliora.internal

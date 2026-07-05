@@ -1,0 +1,17 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: kafka-topics-init
+spec:
+  template:
+    spec:
+      containers:
+        - name: topics
+          image: bitnami/kafka:3.6
+          command:
+            - /bin/sh
+            - -c
+            - |
+              kafka-topics.sh --create --topic device.telemetry.raw &&
+              kafka-topics.sh --create --topic device.telemetry.parsed &&
+              kafka-topics.sh --create --topic device.commands
