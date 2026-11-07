@@ -1,0 +1,2 @@
+// gateway-mqtt-bridge — branch-only sketch (HEL-635).
+// Full implementation pending review; see the tracking ticket.
